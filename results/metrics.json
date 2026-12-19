@@ -1,0 +1,154 @@
+{
+  "comparisons": [
+    {
+      "a": "basic",
+      "b": "raw",
+      "delta_recall@1": 0.0219,
+      "p_value": 0.0
+    },
+    {
+      "a": "orthographic",
+      "b": "raw",
+      "delta_recall@1": 0.0307,
+      "p_value": 0.0
+    },
+    {
+      "a": "orthographic_stop",
+      "b": "raw",
+      "delta_recall@1": 0.0294,
+      "p_value": 0.0
+    },
+    {
+      "a": "orthographic_stem",
+      "b": "raw",
+      "delta_recall@1": 0.067,
+      "p_value": 0.0
+    },
+    {
+      "a": "ta_marbuta",
+      "b": "raw",
+      "delta_recall@1": 0.0288,
+      "p_value": 0.0
+    },
+    {
+      "a": "query_only",
+      "b": "raw",
+      "delta_recall@1": -0.0564,
+      "p_value": 0.0
+    }
+  ],
+  "configs": {
+    "basic": {
+      "description": "diacritics and tatweel removed",
+      "metrics": {
+        "answer_in_context@1": 0.7657,
+        "answer_in_context@5": 0.9367,
+        "mrr@10": 0.8333,
+        "recall@1": 0.7531,
+        "recall@10": 0.9549,
+        "recall@5": 0.9342
+      },
+      "recall@1_ci95": [
+        0.7331,
+        0.7744
+      ]
+    },
+    "orthographic": {
+      "description": "plus alef and ya unification and Arabic-Indic digits",
+      "metrics": {
+        "answer_in_context@1": 0.7744,
+        "answer_in_context@5": 0.9467,
+        "mrr@10": 0.8431,
+        "recall@1": 0.7619,
+        "recall@10": 0.963,
+        "recall@5": 0.9449
+      },
+      "recall@1_ci95": [
+        0.7419,
+        0.7826
+      ]
+    },
+    "orthographic_stem": {
+      "description": "plus the light stemmer",
+      "metrics": {
+        "answer_in_context@1": 0.8089,
+        "answer_in_context@5": 0.9718,
+        "mrr@10": 0.874,
+        "recall@1": 0.7982,
+        "recall@10": 0.9818,
+        "recall@5": 0.9731
+      },
+      "recall@1_ci95": [
+        0.7794,
+        0.8189
+      ]
+    },
+    "orthographic_stop": {
+      "description": "plus a stopword list",
+      "metrics": {
+        "answer_in_context@1": 0.7744,
+        "answer_in_context@5": 0.9486,
+        "mrr@10": 0.8428,
+        "recall@1": 0.7607,
+        "recall@10": 0.9649,
+        "recall@5": 0.9461
+      },
+      "recall@1_ci95": [
+        0.74,
+        0.782
+      ]
+    },
+    "query_only": {
+      "description": "documents raw, queries normalised: the mismatch case",
+      "metrics": {
+        "answer_in_context@1": 0.6861,
+        "answer_in_context@5": 0.8929,
+        "mrr@10": 0.7683,
+        "recall@1": 0.6748,
+        "recall@10": 0.9217,
+        "recall@5": 0.8897
+      },
+      "recall@1_ci95": [
+        0.6523,
+        0.6974
+      ]
+    },
+    "raw": {
+      "description": "whitespace and punctuation only, the baseline",
+      "metrics": {
+        "answer_in_context@1": 0.7437,
+        "answer_in_context@5": 0.9248,
+        "mrr@10": 0.8155,
+        "recall@1": 0.7312,
+        "recall@10": 0.9449,
+        "recall@5": 0.9223
+      },
+      "recall@1_ci95": [
+        0.7099,
+        0.7531
+      ]
+    },
+    "ta_marbuta": {
+      "description": "plus ta marbuta mapped to ha",
+      "metrics": {
+        "answer_in_context@1": 0.7726,
+        "answer_in_context@5": 0.9467,
+        "mrr@10": 0.842,
+        "recall@1": 0.76,
+        "recall@10": 0.963,
+        "recall@5": 0.9449
+      },
+      "recall@1_ci95": [
+        0.7387,
+        0.7807
+      ]
+    }
+  },
+  "corpus": {
+    "answers_found_in_gold_passage": 1590,
+    "mean_passage_words": 103.0,
+    "passage_words": 41101,
+    "passages": 399,
+    "questions": 1596
+  }
+}
