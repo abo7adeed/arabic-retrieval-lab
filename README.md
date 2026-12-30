@@ -98,7 +98,7 @@ Paired bootstrap against raw text: +0.022 (basic), +0.031 (orthographic), +0.029
 ```bash
 python -m pip install -e .
 python -m arabic_retrieval_lab.cli   # downloads ArQuAD, about 7 s, writes results/
-python -m pytest -q                   # 32 tests, all offline
+python -m pytest -q                   # 34 tests, all offline
 ```
 
 ## Layout
@@ -112,7 +112,7 @@ src/arabic_retrieval_lab/
   evaluate.py   the seven configurations and the result payload
   figures.py    the two charts above
   cli.py        entry point
-tests/          32 pytest tests
+tests/          34 pytest tests
 results/        metrics.json and the figures
 ```
 
